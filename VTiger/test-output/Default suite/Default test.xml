@@ -3,3 +3,6 @@
 <testsuite ignored="0" hostname="LAPTOP-8QI28HGD" failures="0" tests="1" name="Default test" time="2.771" errors="0" timestamp="2026-12-22T17:06:41 IST">
   <testcase classname="com.client.VTiger.Organization.TejasVTiger" name="logintest" time="2.704"/>
 </testsuite> <!-- Default test -->
+<testsuite ignored="0" hostname="DESKTOP-30529BH" failures="0" tests="1" name="Default test" time="0.095" errors="0" timestamp="2026-12-22T17:08:11 IST">
+  <testcase classname="com.client.VTiger.Organization.SnehaTest" name="test" time="0.018"/>
+</testsuite> <!-- Default test -->
