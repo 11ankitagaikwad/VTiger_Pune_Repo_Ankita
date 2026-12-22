@@ -27,4 +27,9 @@ public class ContactTest extends BaseClass{
 	{
 		System.out.println("delete contact test method");
 	}
+	@Test
+	public void t1()
+	{
+		System.out.println("TL update");
+	}
 }
