@@ -2,16 +2,40 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-23T12:13:35 IST" name="Default suite" finished-at="2026-12-23T12:13:58 IST" duration-ms="23334">
+  <suite started-at="2026-12-23T13:10:15 IST" name="Default suite" finished-at="2026-12-23T13:10:25 IST" duration-ms="9470">
     <groups>
     </groups>
-    <test started-at="2026-12-23T12:13:35 IST" name="Default test" finished-at="2026-12-23T12:13:58 IST" duration-ms="23334">
-      <class name="com.client.VTiger.Organization.HarshalTest">
-        <test-method signature="EveningBreak()[pri:0, instance:com.client.VTiger.Organization.HarshalTest@1bb5a082]" started-at="2026-12-23T12:13:35 IST" name="EveningBreak" finished-at="2026-12-23T12:13:58 IST" duration-ms="23189" status="PASS">
+    <test started-at="2026-12-23T13:10:15 IST" name="Default test" finished-at="2026-12-23T13:10:25 IST" duration-ms="9470">
+      <class name="com.client.VTiger.Organization.CreateOrgTest">
+        <test-method is-config="true" signature="bsConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:15 IST" name="bsConfigM" finished-at="2026-12-23T13:10:15 IST" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- EveningBreak -->
-      </class> <!-- com.client.VTiger.Organization.HarshalTest -->
+        </test-method> <!-- bsConfigM -->
+        <test-method is-config="true" signature="bcConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:15 IST" name="bcConfigM" finished-at="2026-12-23T13:10:18 IST" duration-ms="2345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bcConfigM -->
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:18 IST" name="bmConfigM" finished-at="2026-12-23T13:10:20 IST" duration-ms="2908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="createOrgTest()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:20 IST" name="createOrgTest" finished-at="2026-12-23T13:10:24 IST" duration-ms="3064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgTest -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:24 IST" name="amConfigM" finished-at="2026-12-23T13:10:24 IST" duration-ms="890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="acConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:24 IST" name="acConfigM" finished-at="2026-12-23T13:10:25 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfigM -->
+        <test-method is-config="true" signature="asConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:25 IST" name="asConfigM" finished-at="2026-12-23T13:10:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- asConfigM -->
+      </class> <!-- com.client.VTiger.Organization.CreateOrgTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
